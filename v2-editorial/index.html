@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAPA ACID — Nice Boys Who Play Rock N' Roll (Editorial Edition)</title>
+  <meta
+    name="description"
+    content="Papa Acid — Rock N' Roll & Blues unit from Jember, based in Jakarta. Dark Analog Editorial Website, Interactive Vinyl Discography, Live Tour Ledger & Prototype Merch Store."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/jpeg" href="../assets/images/logo-papa-acid.jpg" />
+  <link rel="stylesheet" href="css/v2.css" />
+</head>
+<body>
+  <!-- Subtle Analog Film Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Floating Glassmorphic Navigation Bar -->
+  <header class="v2-header" id="v2-header">
+    <div class="v2-header-bar">
+      <a href="#hero" class="v2-brand" aria-label="Papa Acid Top">
+        <span class="v2-logo-ring">
+          <img src="../assets/images/logo-papa-acid.jpg" alt="Papa Acid" />
+        </span>
+        <span class="v2-brand-text">
+          <strong>PAPA ACID</strong>
+          <small>JEMBER &rarr; JAKARTA</small>
+        </span>
+      </a>
+
+      <nav class="v2-nav" aria-label="Primary Navigation">
+        <a href="#discography" class="v2-nav-link">MUSIC</a>
+        <a href="#merch" class="v2-nav-link">MERCH</a>
+        <a href="#live" class="v2-nav-link">TOUR</a>
+        <a href="#booking" class="v2-nav-link">BOOKING</a>
+      </nav>
+
+      <div class="v2-header-right">
+        <a href="../index.html" class="v2-switch-pill" title="Bandingkan dengan Versi 1 (Classic Store UI)">
+          <span>V1 CLASSIC</span>
+        </a>
+        <button type="button" class="v2-cart-pill" id="v2-cart-open" aria-label="Buka Keranjang Belanja">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>BAG</span>
+          <span class="v2-cart-badge" id="v2-cart-count">0</span>
+        </button>
+        <button
+          type="button"
+          class="v2-menu-btn"
+          id="v2-menu-open"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Height Drawer -->
+  <div class="v2-backdrop" id="v2-mobile-backdrop" hidden></div>
+  <aside class="v2-mobile-drawer" id="v2-mobile-drawer" aria-hidden="true">
+    <div class="v2-drawer-head">
+      <span class="mono-label">NAVIGATION // 01</span>
+      <button type="button" class="v2-icon-close" id="v2-menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="v2-mobile-links">
+      <a href="#hero" data-close-mobile><span>00</span> HOME</a>
+      <a href="#discography" data-close-mobile><span>01</span> DISCOGRAPHY</a>
+      <a href="#merch" data-close-mobile><span>02</span> PROTOTYPE MERCH</a>
+      <a href="#live" data-close-mobile><span>03</span> LIVE &amp; TOUR</a>
+      <a href="#booking" data-close-mobile><span>04</span> BOOKING &amp; CONTACT</a>
+      <a href="../index.html" data-close-mobile><span>&larr;</span> V1 CLASSIC STORE</a>
+    </nav>
+    <div class="v2-mobile-foot">
+      <a href="https://www.instagram.com/_papaacid/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+      <a href="https://open.spotify.com/artist/5snpLrCwJwHAaIRsWEwZnQ" target="_blank" rel="noopener noreferrer">SPOTIFY</a>
+      <a href="https://www.youtube.com/@_papaacidband" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+      <a href="https://linktr.ee/_papaacid" target="_blank" rel="noopener noreferrer">LINKTREE</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- ================================================================
+         01. HERO — EDITORIAL ROCK POSTER & LIVE SPLIT
+         ================================================================ -->
+    <section class="v2-hero" id="hero">
+      <div class="v2-hero-bg-layer">
+        <img src="../assets/images/hero-bg.jpg" alt="" class="v2-hero-ambient" fetchpriority="high" />
+        <div class="v2-hero-vignette"></div>
+      </div>
+
+      <div class="v2-container v2-hero-inner">
+        <div class="v2-hero-top-meta">
+          <span class="mono-tag"><span class="live-dot"></span> ROCK N' ROLL &amp; BLUES UNIT</span>
+          <span class="mono-tag">CAT. NO. PA-LP-001 // EST. JEMBER — JAKARTA</span>
+        </div>
+
+        <div class="v2-hero-grid">
+          <div class="v2-hero-copy">
+            <h1 class="v2-hero-title">
+              <span class="title-line">PAPA</span>
+              <span class="title-line title-accent">ACID</span>
+            </h1>
+            <p class="v2-hero-serif">&ldquo;Nice Boys Who Play Rock N&rsquo; Roll.&rdquo;</p>
+            <p class="v2-hero-desc">
+              Unit rock &amp; blues mentah asal Jember yang kini menggebrak panggung-panggung Jakarta. Distorsi era 70-an, keringat panggung, dan balada rock tanpa basa-basi.
+            </p>
+            <div class="v2-hero-actions">
+              <a href="#discography" class="v2-btn-acid">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3" />
+                </svg>
+                <span>SPIN THE ALBUM</span>
+              </a>
+              <a href="#merch" class="v2-btn-ghost">
+                <span>PROTOTYPE MERCH</span>
+                <span>&darr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Editorial Live Stage Frame + Spinning Emblem Stamp -->
+          <div class="v2-hero-visual">
+            <figure class="v2-stage-frame">
+              <img
+                src="../assets/images/tour-banner.webp"
+                alt="Papa Acid live performance at Weekend Kalcer Jember"
+                fetchpriority="high"
+              />
+              <figcaption>
+                <span>JURNAL ACID // LIVE FRAME</span>
+                <span>WEEKEND KALCER, JEMBER</span>
+              </figcaption>
+            </figure>
+
+            <a href="#discography" class="v2-spinning-stamp" aria-label="Listen to Nice Boys Who Play Rock N' Roll">
+              <svg viewBox="0 0 120 120" class="stamp-ring-svg" aria-hidden="true">
+                <defs>
+                  <path id="stampCirclePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text fill="#F4EDE2" font-family="'Space Mono', monospace" font-size="6.8" letter-spacing="1.25">
+                  <textPath href="#stampCirclePath">PAPA ACID &bull; NICE BOYS WHO PLAY ROCK N' ROLL &bull;</textPath>
+                </text>
+              </svg>
+              <img src="../assets/images/logo-papa-acid.jpg" alt="" class="stamp-center-logo" />
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Quick Stats / Highlights -->
+        <div class="v2-hero-footer-strip">
+          <div class="strip-item">
+            <span class="mono-dim">DEBUT ALBUM</span>
+            <strong>Nice Boys Who Play Rock N&rsquo; Roll (2023)</strong>
+          </div>
+          <div class="strip-item">
+            <span class="mono-dim">NEXT GIG</span>
+            <strong>13 DEC 2026 &mdash; Bali United Studio, JKT</strong>
+          </div>
+          <div class="strip-item">
+            <span class="mono-dim">COMMUNITY</span>
+            <strong>#ANAKPAPA &bull; @_PAPAACID</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Acid Marquee -->
+    <div class="v2-marquee" aria-hidden="true">
+      <div class="v2-marquee-track">
+        <span>NICE BOYS WHO PLAY ROCK N&rsquo; ROLL</span>
+        <span class="m-star">&#10022;</span>
+        <span>WEEDUCATION</span>
+        <span class="m-star">&#10022;</span>
+        <span>SARAYYY</span>
+        <span class="m-star">&#10022;</span>
+        <span>HEY GIRL</span>
+        <span class="m-star">&#10022;</span>
+        <span>CONDESCENDING MAN</span>
+        <span class="m-star">&#10022;</span>
+        <span>THE UNFORGOTTEN</span>
+        <span class="m-star">&#10022;</span>
+        <span>JURNAL ACID</span>
+        <span class="m-star">&#10022;</span>
+        <span>NICE BOYS WHO PLAY ROCK N&rsquo; ROLL</span>
+        <span class="m-star">&#10022;</span>
+        <span>WEEDUCATION</span>
+        <span class="m-star">&#10022;</span>
+        <span>SARAYYY</span>
+        <span class="m-star">&#10022;</span>
+        <span>HEY GIRL</span>
+        <span class="m-star">&#10022;</span>
+        <span>CONDESCENDING MAN</span>
+        <span class="m-star">&#10022;</span>
+        <span>THE UNFORGOTTEN</span>
+        <span class="m-star">&#10022;</span>
+        <span>JURNAL ACID</span>
+        <span class="m-star">&#10022;</span>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         02. DISCOGRAPHY — INTERACTIVE VINYL LISTENING ROOM
+         ================================================================ -->
+    <section class="v2-section v2-discography" id="discography">
+      <div class="v2-container">
+        <div class="v2-sec-header">
+          <div>
+            <span class="mono-index">01 // DISCOGRAPHY &amp; LINER NOTES</span>
+            <h2 class="v2-sec-title">THE <em>Listening</em> ROOM</h2>
+          </div>
+          <a
+            href="https://open.spotify.com/artist/5snpLrCwJwHAaIRsWEwZnQ"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="v2-inline-link"
+          >FOLLOW ON SPOTIFY &nearr;</a>
+        </div>
+
+        <!-- Release Switcher Pills -->
+        <div class="v2-release-tabs" id="v2-release-tabs" role="tablist" aria-label="Pilih rilisan Papa Acid"></div>
+
+        <!-- Active Vinyl + Spotify Listening Stage -->
+        <div class="v2-listening-stage" id="v2-listening-stage"></div>
+
+        <!-- Jurnal Acid Video Reel Strip -->
+        <div class="v2-video-section">
+          <div class="v2-sub-bar">
+            <span class="mono-index">VIDEO ARCHIVE // YOUTUBE @_PAPAACIDBAND</span>
+            <a href="https://www.youtube.com/@_papaacidband" target="_blank" rel="noopener noreferrer" class="v2-inline-link">ALL VIDEOS &nearr;</a>
+          </div>
+          <div class="v2-video-grid" id="v2-video-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03. PROTOTYPE MERCH ATELIER & CART SIMULATION
+         ================================================================ -->
+    <section class="v2-section v2-merch" id="merch">
+      <div class="v2-container">
+        <div class="v2-sec-header">
+          <div>
+            <span class="mono-index">02 // PROTOTYPE MERCH ATELIER</span>
+            <h2 class="v2-sec-title">WEAR THE <em>Noise</em></h2>
+          </div>
+          <div class="v2-merch-promo-chip">
+            <span class="live-dot"></span>
+            <span>SIMULASI CART &bull; KODE PROMO: <strong>ANAKPAPA</strong> (10% OFF)</span>
+          </div>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="v2-filter-row" id="v2-merch-filters" role="tablist" aria-label="Filter merchandise"></div>
+
+        <!-- Editorial Merch Specimen Grid -->
+        <div class="v2-merch-grid" id="v2-merch-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04. LIVE & TOUR LEDGER
+         ================================================================ -->
+    <section class="v2-section v2-live" id="live">
+      <div class="v2-container">
+        <div class="v2-sec-header">
+          <div>
+            <span class="mono-index">03 // ON THE ROAD</span>
+            <h2 class="v2-sec-title">LIVE <em>Dates</em> &amp; JURNAL</h2>
+          </div>
+          <span class="mono-dim">JEMBER &bull; MALANG &bull; SIDOARJO &bull; BALI &bull; JAKARTA</span>
+        </div>
+
+        <div class="v2-live-layout">
+          <div class="v2-live-poster">
+            <img src="../assets/images/tour-banner.webp" alt="Papa Acid Live on Stage" loading="lazy" />
+            <div class="v2-live-poster-caption">
+              <span class="mono-tag">FEATURED GIG</span>
+              <h3>A Decade of Rock &mdash; 10th Anniversary of White Swan</h3>
+              <p>Bali United Studio, Kebon Jeruk, Jakarta Barat &bull; 13 Dec 2026 &bull; 15:00 WIB</p>
+              <a href="https://kolektik.com" target="_blank" rel="noopener noreferrer" class="v2-btn-acid">GET TICKETS &nearr;</a>
+            </div>
+          </div>
+
+          <div class="v2-tour-ledger" id="v2-tour-ledger"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         05. BACKSTAGE BOOKING & CONTACT
+         ================================================================ -->
+    <section class="v2-section v2-booking" id="booking">
+      <div class="v2-container">
+        <div class="v2-booking-grid">
+          <div class="v2-booking-info">
+            <span class="mono-index">04 // BACKSTAGE &amp; MANAGEMENT</span>
+            <h2 class="v2-sec-title">BOOK <em>Papa Acid</em> FOR YOUR STAGE</h2>
+            <p class="v2-booking-lead">
+              Siap membakar panggung festival, gig kampus, showcase intim, atau kolaborasi merchandise? Hubungi tim manajemen kami langsung atau kirim detail acaramu.
+            </p>
+
+            <div class="v2-contact-list" id="v2-contact-list"></div>
+
+            <div class="v2-social-row">
+              <a href="https://www.instagram.com/_papaacid/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
+              <a href="https://www.threads.com/@_papaacid" target="_blank" rel="noopener noreferrer">Threads &nearr;</a>
+              <a href="https://open.spotify.com/artist/5snpLrCwJwHAaIRsWEwZnQ" target="_blank" rel="noopener noreferrer">Spotify &nearr;</a>
+              <a href="https://www.youtube.com/@_papaacidband" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a>
+              <a href="https://linktr.ee/_papaacid" target="_blank" rel="noopener noreferrer">Linktree &nearr;</a>
+            </div>
+          </div>
+
+          <div class="v2-booking-form-card">
+            <div class="v2-form-head">
+              <span class="mono-index">INQUIRY DISPATCH</span>
+              <span class="mono-dim">RESPONSE &lt; 24H</span>
+            </div>
+            <form id="v2-contact-form">
+              <div class="v2-field">
+                <label for="v2-name">NAMA / PENYELENGGARA</label>
+                <input type="text" id="v2-name" name="name" autocomplete="name" required placeholder="Nama kamu atau nama event/brand" />
+              </div>
+              <div class="v2-field-row">
+                <div class="v2-field">
+                  <label for="v2-email">EMAIL</label>
+                  <input type="email" id="v2-email" name="email" autocomplete="email" required placeholder="kamu@domain.com" />
+                </div>
+                <div class="v2-field">
+                  <label for="v2-topic">KEPERLUAN</label>
+                  <select id="v2-topic" name="topic">
+                    <option value="Booking Panggung">Booking Panggung</option>
+                    <option value="Kolaborasi Merch">Kolaborasi Merch</option>
+                    <option value="Press / Interview">Press / Interview</option>
+                    <option value="Lainnya">Lainnya</option>
+                  </select>
+                </div>
+              </div>
+              <div class="v2-field">
+                <label for="v2-msg">DETAIL PESAN / TANGGAL ACARA</label>
+                <textarea id="v2-msg" name="message" required placeholder="Ceritakan tanggal acara, kota, venue, atau ide kolaborasinya..."></textarea>
+              </div>
+              <button type="submit" class="v2-btn-acid v2-btn-full">KIRIM PESAN (SIMULASI) &rarr;</button>
+              <div id="v2-contact-status" class="v2-form-status" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Colossal Editorial Footer -->
+  <footer class="v2-footer">
+    <div class="v2-container">
+      <div class="v2-footer-giant" aria-hidden="true">PAPA ACID</div>
+      <div class="v2-footer-meta">
+        <div class="v2-footer-left">
+          <img src="../assets/images/logo-papa-acid.jpg" alt="Papa Acid" class="v2-footer-emblem" />
+          <span>&copy; 2026 PAPA ACID &mdash; NICE BOYS WHO PLAY ROCK N&rsquo; ROLL.</span>
+        </div>
+        <div class="v2-footer-links">
+          <a href="#discography">Music</a>
+          <a href="#merch">Merch</a>
+          <a href="#live">Tour</a>
+          <a href="#booking">Booking</a>
+          <a href="../index.html">Switch to V1 Classic &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Out Cart Drawer (Dark Analog Style) -->
+  <div class="v2-backdrop" id="v2-cart-backdrop" hidden></div>
+  <aside class="v2-cart-drawer" id="v2-cart-drawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="v2-drawer-head">
+      <div>
+        <span class="mono-label">SHOPPING BAG // SIMULATION</span>
+        <h3 class="v2-drawer-heading">Your Merch (<span id="v2-drawer-count">0</span>)</h3>
+      </div>
+      <button type="button" class="v2-icon-close" id="v2-cart-close" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="v2-cart-items" id="v2-cart-items"></div>
+    <div class="v2-cart-footer" id="v2-cart-footer"></div>
+  </aside>
+
+  <!-- Product Detail Inspection Modal -->
+  <dialog class="v2-dialog v2-dialog-wide" id="v2-product-dialog" aria-labelledby="v2-pdp-title">
+    <div class="v2-dialog-head">
+      <span class="mono-label" id="v2-pdp-sku">SPECIMEN // PA-M01</span>
+      <button type="button" class="v2-icon-close" data-close-v2-dialog="v2-product-dialog" aria-label="Close">&times;</button>
+    </div>
+    <div class="v2-dialog-body" id="v2-product-dialog-body"></div>
+  </dialog>
+
+  <!-- Size Guide Modal -->
+  <dialog class="v2-dialog" id="v2-size-dialog" aria-labelledby="v2-size-title">
+    <div class="v2-dialog-head">
+      <span class="mono-label" id="v2-size-title">SIZE CHART // CENTIMETERS</span>
+      <button type="button" class="v2-icon-close" data-close-v2-dialog="v2-size-dialog" aria-label="Close">&times;</button>
+    </div>
+    <div class="v2-dialog-body">
+      <p class="v2-modal-note">Potongan <strong>Heavyweight Boxy / Oversized Fit</strong> (24s &amp; 20s Combed Cotton). Toleransi jahitan &plusmn;1&ndash;2 cm.</p>
+      <div class="v2-table-scroll">
+        <table class="v2-size-table">
+          <thead>
+            <tr><th>SIZE</th><th>CHEST (CM)</th><th>LENGTH (CM)</th><th>SLEEVE (CM)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>S</td><td>52</td><td>68</td><td>21</td></tr>
+            <tr><td>M</td><td>55</td><td>71</td><td>22</td></tr>
+            <tr><td>L</td><td>58</td><td>74</td><td>23</td></tr>
+            <tr><td>XL</td><td>61</td><td>77</td><td>24</td></tr>
+            <tr><td>2XL</td><td>64</td><td>80</td><td>25</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Checkout Simulation Modal (Concert Ticket Stub Receipt) -->
+  <dialog class="v2-dialog" id="v2-checkout-dialog" aria-labelledby="v2-checkout-title">
+    <div class="v2-dialog-head">
+      <span class="mono-label" id="v2-checkout-title">CHECKOUT SIMULATION // DEMO ONLY</span>
+      <button type="button" class="v2-icon-close" data-close-v2-dialog="v2-checkout-dialog" aria-label="Close">&times;</button>
+    </div>
+    <div class="v2-dialog-body" id="v2-checkout-dialog-body"></div>
+  </dialog>
+
+  <!-- Toast Region -->
+  <div class="v2-toast-region" id="v2-toast-region" aria-live="polite"></div>
+
+  <!-- Reuse shared authentic band & merch data -->
+  <script defer src="../js/data.js"></script>
+  <script defer src="js/v2.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Secrets, credentials & environment files (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*secret*
+*credential*
+*token*
+id_rsa*
+id_ed25519*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+node_modules/
